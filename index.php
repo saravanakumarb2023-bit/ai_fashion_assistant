@@ -9,8 +9,8 @@ if (!isset($_SESSION['user_id'])) {
 }
 
 // Gemini API Configuration
-define('GEMINI_API_KEY', 'AIzaSyBYZyiluTe_xlWuTJWGmHJdSQxIoqm495A');
-define('GEMINI_API_URL', 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent');
+define('GEMINI_API_KEY', 'api_key_fill_it_here');
+define('GEMINI_API_URL', 'api_url');
 
 // Wardrobe Controller Class with Gemini integration
 class WardrobeController {
@@ -3208,4 +3208,5 @@ unset($_SESSION['ai_recommendations'], $_SESSION['ai_occasion'], $_SESSION['ai_s
         });
     </script>
 </body>
+
 </html>
